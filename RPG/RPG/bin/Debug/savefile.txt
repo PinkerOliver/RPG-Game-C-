@@ -1,0 +1,16 @@
+Player
+100
+100
+100
+1000
+Wooden Stick
+Leather Armor
+Enemy
+100
+100
+100
+Rusty Sword
+Leather Armor
+100
+100
+100
